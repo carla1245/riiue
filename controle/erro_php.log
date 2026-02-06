@@ -1,0 +1,12 @@
+[18-Jul-2025 00:25:13 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\riiue\controle\cadastroEstruturaFuncional.php:60
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\riiue\controle\cadastroEstruturaFuncional.php on line 60
+[18-Jul-2025 00:27:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\riiue\controle\cadastroEstruturaFuncional.php:60
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\riiue\controle\cadastroEstruturaFuncional.php on line 60
+[18-Jul-2025 00:27:31 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\riiue\controle\cadastroEstruturaFuncional.php:60
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\riiue\controle\cadastroEstruturaFuncional.php on line 60
